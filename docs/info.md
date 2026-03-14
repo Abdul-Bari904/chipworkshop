@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Accepts different inputs to light segments of a CC seven-segment display.
 
 ## How to test
 
